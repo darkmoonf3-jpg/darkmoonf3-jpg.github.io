@@ -1,0 +1,1 @@
+{"client_id":"https://darkmoonf3-jpg.github.io/cimd.json","client_name":"iamsink-braze-mcp-hunt (HackerOne-iamsink)","grant_types":["authorization_code","refresh_token"],"redirect_uris":["http://127.0.0.1:8765/callback"],"response_types":["code"],"scope":"mcp:tools mcp:resources","token_endpoint_auth_method":"none"}
